@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.3 (2026-12-14)
+
+- Renamed from aeo-skills to get-cited-by-chatgpt. Old links and install commands redirect.
+
 ## 0.5.2 (2026-12-14)
 
 - GitHub account renamed to chetnaio: install commands and links point to github.com/chetnaio.
@@ -23,4 +27,4 @@
 
 ## 0.2.0 (2026-11-21)
 
-First release of AEO Skills: 6 skills, 1 scripts.
+First release of Get Cited by ChatGPT: 6 skills, 1 scripts.

@@ -1,15 +1,15 @@
 {
-  "name": "aeo-skills",
+  "name": "get-cited-by-chatgpt",
   "owner": {
     "name": "Chetna Sharma"
   },
-  "description": "AEO Skills by Chetna Sharma: Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews.",
+  "description": "Get Cited by ChatGPT by Chetna Sharma: Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews.",
   "plugins": [
     {
-      "name": "aeo-skills",
+      "name": "get-cited-by-chatgpt",
       "source": "./",
-      "description": "AEO Skills by Chetna Sharma: Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews.",
-      "version": "0.5.2",
+      "description": "Get Cited by ChatGPT by Chetna Sharma: Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews.",
+      "version": "0.5.3",
       "keywords": [
         "marketing",
         "agent-skills",

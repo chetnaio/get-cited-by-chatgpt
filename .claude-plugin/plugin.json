@@ -1,11 +1,11 @@
 {
   "name": "aeo-skills",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "AEO Skills by Chetna Sharma: Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews.",
   "author": {
     "name": "Chetna Sharma"
   },
-  "homepage": "https://github.com/pengirlchetna/aeo-skills",
+  "homepage": "https://github.com/chetnaio/aeo-skills",
   "keywords": [
     "marketing",
     "agent-skills",

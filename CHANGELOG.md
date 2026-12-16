@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.4 (2026-12-16)
+
+- `ai-answer-monitor` and `ai-visibility-audit` now pull ChatGPT's own mentions, clicks and discovery topics from Business Hub, and check the brand is claimed with correct details.
+
 ## 0.5.3 (2026-12-14)
 
 - Renamed from aeo-skills to get-cited-by-chatgpt. Old links and install commands redirect.

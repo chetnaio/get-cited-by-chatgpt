@@ -9,7 +9,7 @@
       "name": "get-cited-by-chatgpt",
       "source": "./",
       "description": "Get Cited by ChatGPT by Chetna Sharma: Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews.",
-      "version": "0.5.4",
+      "version": "0.5.5",
       "keywords": [
         "marketing",
         "agent-skills",

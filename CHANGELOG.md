@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5 (2026-12-17)
+
+- `ai-answer-monitor` can read Google's AI Overviews and AI Mode numbers from GA4's Generative AI pages report, split by country and device.
+
 ## 0.5.4 (2026-12-16)
 
 - `ai-answer-monitor` and `ai-visibility-audit` now pull ChatGPT's own mentions, clicks and discovery topics from Business Hub, and check the brand is claimed with correct details.

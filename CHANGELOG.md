@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.6 (2026-12-22)
+
+- Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.
+
 ## 0.5.5 (2026-12-17)
 
 - `ai-answer-monitor` can read Google's AI Overviews and AI Mode numbers from GA4's Generative AI pages report, split by country and device.
